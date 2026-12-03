@@ -127,7 +127,7 @@ export const Header: React.FC<HeaderProps> = ({ onShowToast }) => {
 
       {/* Physical Address Line */}
       <p className="text-xs text-sky-950/90 mt-2 font-semibold tracking-tight">
-        # 209, Kandy Road, Rambuk Ela, Sri Lanka
+        {ASSOCIATION_DATA.organization.address}
       </p>
     </header>
   );

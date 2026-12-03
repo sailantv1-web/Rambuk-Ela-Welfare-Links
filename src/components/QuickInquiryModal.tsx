@@ -123,7 +123,7 @@ export const QuickInquiryModal: React.FC<QuickInquiryModalProps> = ({
               type="text"
               value={address}
               onChange={(e) => setAddress(e.target.value)}
-              placeholder="e.g. # 209, Kandy Road, Rambuk Ela"
+              placeholder="e.g. # 209, Rambuk Ela, Vilanagama, Kandy"
               className="w-full text-xs p-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-emerald-500 text-slate-800"
             />
           </div>

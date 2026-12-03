@@ -48,18 +48,18 @@ export const ASSOCIATION_DATA = {
     shortName: "RBK Welfare",
     sinhalaName: "රඹුක්-ඇල සුභසාධන සංවිධානය",
     motto: "Let's Unite — Let's Serve the Community",
-    address: "# 209, Kandy Road, Rambuk Ela, Sri Lanka",
+    address: "# 209, Rambuk Ela, Vilanagama, Kandy, Sri Lanka",
     regNo: "KDS/AKU/5/5/OR/126",
     logoUrl: "/assets/aistudio/RBK_logo-01_3000d056.jpg",
     establishedYear: "2011",
     district: "Kandy District",
     province: "Central Province",
     postalCode: "20150",
-    googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=209+Kandy+Road+Rambuk+Ela+Akurana+Sri+Lanka",
-    googleMapsEmbedUrl: "https://maps.google.com/maps?q=Rambuk%20Ela,%20Akurana,%20Kandy,%20Sri%20Lanka&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    googleMapsUrl: "https://www.google.com/maps/place/RAMBUK+ELA+HARDWARE/@7.4293392,80.5868273,17z/data=!3m1!4b1!4m6!3m5!1s0x3ae3458f81c479fb:0x819afe38f76a3586!8m2!3d7.4293392!4d80.5868273!16s%2Fg%2F11jpvlg_0y?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
+    googleMapsEmbedUrl: "https://maps.google.com/maps?q=7.4293392,80.5868273&t=&z=17&ie=UTF8&iwloc=&output=embed",
     coordinates: {
-      lat: 7.3785,
-      lng: 80.6192
+      lat: 7.4293392,
+      lng: 80.5868273
     }
   },
 
@@ -265,7 +265,7 @@ export function generateVCard(): string {
     `TITLE:Official Community Welfare Registry`,
     `TEL;TYPE=CELL,VOICE:${direct.phone}`,
     `EMAIL;TYPE=PREF,INTERNET:${direct.email}`,
-    `ADR;TYPE=WORK:;;# 209 Kandy Road;Rambuk Ela;Central Province;20150;Sri Lanka`,
+    `ADR;TYPE=WORK:;;# 209, Rambuk Ela, Vilanagama;Kandy;Central Province;20150;Sri Lanka`,
     `URL:${org.googleMapsUrl}`,
     `NOTE:Govt Reg No: ${org.regNo} | Motto: ${org.motto}`,
     'END:VCARD'

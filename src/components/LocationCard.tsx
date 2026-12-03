@@ -46,7 +46,7 @@ export const LocationCard: React.FC<LocationCardProps> = ({ onShowToast }) => {
               {org.address}
             </div>
             <div className="text-xs text-slate-600 mt-1">
-              Rambuk Ela · Akurana DS Division · Kandy District
+              Rambuk Ela · Vilanagama · Kandy District
             </div>
             <div className="text-[11px] text-slate-400 mt-0.5 font-mono">
               Postal Code: {org.postalCode} · Sri Lanka
