@@ -55,11 +55,11 @@ export const ASSOCIATION_DATA = {
     district: "Kandy District",
     province: "Central Province",
     postalCode: "20150",
-    googleMapsUrl: "https://www.google.com/maps/place/RAMBUK+ELA+HARDWARE/@7.4293392,80.5868273,17z/data=!3m1!4b1!4m6!3m5!1s0x3ae3458f81c479fb:0x819afe38f76a3586!8m2!3d7.4293392!4d80.5868273!16s%2Fg%2F11jpvlg_0y?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
-    googleMapsEmbedUrl: "https://maps.google.com/maps?q=7.4293392,80.5868273&t=&z=17&ie=UTF8&iwloc=&output=embed",
+    googleMapsUrl: "https://www.google.com/maps/place/Rambuk-Ela+Welfare+Association/@7.4292915,80.5842291,17z/data=!4m10!1m2!2m1!1srambuk-ela+welfare+association!3m6!1s0x3ae3450ef16f833b:0x8904e83ec2a1b9c1!8m2!3d7.4292915!4d80.5868094!15sCh5yYW1idWstZWxhIHdlbGZhcmUgYXNzb2NpYXRpb26SARdub25fcHJvZml0X29yZ2FuaXphdGlvbuABAA!16s%2Fg%2F11p7bs9hqq?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D",
+    googleMapsEmbedUrl: "https://maps.google.com/maps?q=7.4292915,80.5868094&t=&z=17&ie=UTF8&iwloc=&output=embed",
     coordinates: {
-      lat: 7.4293392,
-      lng: 80.5868273
+      lat: 7.4292915,
+      lng: 80.5868094
     }
   },
 
